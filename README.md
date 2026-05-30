@@ -5,8 +5,7 @@ This repository supports the Master's Thesis research on the evaluation metrics 
 
 **Interactive Dashboard**
 
-Additionally, this repository features a Streamlit-based interactive dashboard. It is designed to allow users to visually explore the performance benchmarks and evaluation metrics across the tested datasets without needing to rerun the heavy algorithmic computations.
-
+Additionally, this repository features a Streamlit-based interactive dashboard. It is designed to allow users to explore the performance of UFS algorithms under different metrics.
 **Reproducibility**
 
 To replicate the results, please follow the documentation on the FSEVAL (https://github.com/mrajabinasab/FSEVAL/tree/main) repository regarding how to use the orchestrated code framework.
