@@ -1,5 +1,5 @@
 **Master's Thesis:**
-**Unsupervised Feature Selection Evaluation Metrics**
+**Applicability of Dimensionality Reduction Quality Measures on Feature Attribution**
 
 This repository supports the Master's Thesis research on the evaluation metrics for Unsupervised Feature Selection (UFS) algorithms.
 
