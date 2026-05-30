@@ -1,24 +1,21 @@
-**Master's Thesis:**
-**Applicability of Dimensionality Reduction Quality Measures on Feature Attribution**
+# Master's Thesis: Applicability of Dimensionality Reduction Quality Measures on Feature Attribution
 
 This repository supports the Master's Thesis research on the evaluation metrics for Unsupervised Feature Selection (UFS) algorithms.
 
-**Interactive Dashboard**
+## Interactive Dashboard
 
 Additionally, this repository features a Streamlit-based interactive dashboard. It is designed to allow users to explore the performance of UFS algorithms under different metrics.
-**Reproducibility**
 
-To replicate the results, please follow the documentation on the FSEVAL (https://github.com/mrajabinasab/FSEVAL/tree/main) repository regarding how to use the orchestrated code framework.
+## Reproducibility
 
-The datasets utilised for this research were sourced from the official FSEVAL downloads page (https://fseval.imada.sdu.dk/downloads.html).
+To replicate the results, please follow the documentation on the [FSEVAL](https://github.com/mrajabinasab/FSEVAL/tree/main) repository regarding how to use the orchestrated code framework.
 
-Repository Structure
-* dim_eval.py - Implementation of distance and topology-based metrics used to evaluate the performance of the UFS algorithms.
+The datasets utilised for this research were sourced from the official [FSEVAL downloads page](https://fseval.imada.sdu.dk/downloads.html).
 
-* fs_func.py - The UFS algorithms, following the implementation standards on fseval.imada.sdu.dk.
+## Repository Structure
 
-* main.py - The primary execution file, designed to interface with the FSEVAL library.
-
-* requirements.txt - Contains the required Python libraries and dependencies to run the project.
-
-* dashboard/ - Directory containing the Streamlit interactive dashboard (app.py) and dashboard/benchmark_results, the CSV data required to run it.
+* `dim_eval.py` - Implementation of distance and topology-based metrics used to evaluate the performance of the UFS algorithms.
+* `fs_func.py` - The UFS algorithms, following the implementation standards on fseval.imada.sdu.dk.
+* `main.py` - The primary execution file, designed to interface with the FSEVAL library.
+* `requirements.txt` - Contains the required Python libraries and dependencies to run the project.
+* `dashboard/` - Directory containing the Streamlit interactive dashboard (`app.py`) and `dashboard/benchmark_results`, the CSV data required to run it.
