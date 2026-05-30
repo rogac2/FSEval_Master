@@ -1,16 +1,18 @@
-Master Thesis: Unsupervised Feature Selection Evaluation Metrics
-This repository supports the Master Thesis research on the evaluation metrics for Unsupervised Feature Selection (UFS) algorithms.
+**Master's Thesis:**
+**Unsupervised Feature Selection Evaluation Metrics**
+
+This repository supports the Master's Thesis research on the evaluation metrics for Unsupervised Feature Selection (UFS) algorithms.
 
 Reproducibility
 To replicate the results, please follow the documentation on the FSEVAL (https://github.com/mrajabinasab/FSEVAL/tree/main) repository regarding how to use the orchestrated code framework.
 
-The datasets utilized for this research were sourced from the official FSEVAL downloads page (https://fseval.imada.sdu.dk/downloads.html).
+The datasets utilised for this research were sourced from the official FSEVAL downloads page (https://fseval.imada.sdu.dk/downloads.html).
 
 Repository Structure
-dim_eval.py - Implementation of distance and topology-based metrics used to evaluate the performance of the UFS algorithms.
+* dim_eval.py - Implementation of distance and topology-based metrics used to evaluate the performance of the UFS algorithms.
 
-fs_func.py - The UFS algorithms, following the implementation standards on fseval.imada.sdu.dk.
+* fs_func.py - The UFS algorithms, following the implementation standards on fseval.imada.sdu.dk.
 
-main.py - The primary execution file, designed to interface with the FSEVAL library.
+* main.py - The primary execution file, designed to interface with the FSEVAL library.
 
-requirements.txt - Contains the required Python libraries and dependencies to run the project.
+* requirements.txt - Contains the required Python libraries and dependencies to run the project.
